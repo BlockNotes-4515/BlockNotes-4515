@@ -407,7 +407,7 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
 
 <a href="https://leetcode.com/u/dhayaldhruv274/">
   <img
-    src="https://www.readmecodegen.com/api/leetcode-stats?username=dhayaldhruv274&theme=monokai"
+    src="https://leetcard.jacoblin.cool/dhayaldhruv274?theme=dark&font=Ubuntu&ext=contest"
     alt="LeetCode Stats"
     height="250"
   />

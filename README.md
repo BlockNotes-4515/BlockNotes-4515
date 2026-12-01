@@ -329,6 +329,8 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
 
 <h2 align="center">✦ GitHub Analytics</h2>
 
+[![BlockNotes-4515's GitHub badges](https://gitshine.com/badges/BlockNotes-4515)](https://gitshine.com/stats/BlockNotes-4515#badges)
+
 <p align="center">
   <img
     src="https://ghstats.dev/api/langs?username=BlockNotes-4515&layout=donut&bg=151515&text=9CA3AF&title_color=F5F5F5&icon_color=63F59A&border_color=292929"

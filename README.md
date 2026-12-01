@@ -329,20 +329,25 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
 
 <h2 align="center">✦ GitHub Analytics</h2>
 
+<!--Github Achievements Analytics at (2026-2027) -->
 [![BlockNotes-4515's GitHub badges](https://gitshine.com/badges/BlockNotes-4515)](https://gitshine.com/stats/BlockNotes-4515#badges)
 
+
 <p align="center">
-  <img
-    src="https://ghstats.dev/api/langs?username=BlockNotes-4515&layout=donut&bg=151515&text=9CA3AF&title_color=F5F5F5&icon_color=63F59A&border_color=292929"
-    alt="Top Languages Donut"
-    width="42%"
-  />
-  <img
-    src="https://ghstats.dev/api/langs?username=BlockNotes-4515&layout=grid&bg=151515&text=9CA3AF&title_color=F5F5F5&icon_color=63F59A&border_color=292929"
-    alt="Top Languages Grid"
-    width="54%"
-  />
+  <a href="https://gitshine.com/stats/BlockNotes-4515">
+    <img
+      src="https://gitshine.com/card/BlockNotes-4515?theme=dark&layout=languages"
+      alt="BlockNotes-4515 GitHub Top Languages"
+      width="49%"
+    />
+    <img
+      src="https://gitshine.com/card/BlockNotes-4515?theme=dark&layout=week"
+      alt="BlockNotes-4515 Weekly GitHub Activity"
+      width="49%"
+    />
+  </a>
 </p>
+
 
 <p align="center">
   <img

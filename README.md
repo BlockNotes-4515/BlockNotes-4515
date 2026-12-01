@@ -13,7 +13,7 @@
 <hr>
 
 <img align="right" alt="Coding" width="400" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3b4607a1-1cc6-41f1-926f-892ae880e7a5" style = "border-radius: 75px">
-
+<!-- WHITE UI ANALYTICS OF MY REPO -->
 <p align="center">
   <img src="https://ghstats.dev/api/sparkline?username=BlockNotes-4515&theme=light&days=30&width=320&height=80&border_radius=6.5" alt="Contribution Sparkline" />
 </p>
@@ -23,6 +23,7 @@
   &nbsp;&nbsp;
   <img src="https://ghstats.dev/api/mini?username=BlockNotes-4515&theme=light&metric=contributions" alt="GitHub Contributions" />
 </p>
+<!-- HERE IS THE MAIN SECTION ABOVE -->
 
 ✅ <b> Ex - Former Project Management Intern @Spotify | 🇸🇪 <br>
 ✅ <b> Ex - Technical IoT Head & Core Member at @SDIC | 🇮🇳 <br>

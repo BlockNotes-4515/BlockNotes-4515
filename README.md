@@ -350,11 +350,18 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
 
 
 <p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=BlockNotes-4515&size=large&hide=commits%2Chours%2Cprs&bg=151515&text=9CA3AF&title_color=F5F5F5&icon_color=63F59A&border_color=292929&border_radius=19.5"
-    alt="GitHub Statistics"
-    width="75%"
-  />
+  <a href="https://gitshine.com/stats/BlockNotes-4515">
+    <img
+      src="https://gitshine.com/card/BlockNotes-4515?theme=dark&layout=wrapped"
+      alt="BlockNotes-4515 GitHub Wrapped"
+      width="100%"
+    />
+     <img
+      src="https://gitshine.com/card/BlockNotes-4515?theme=dark"
+      alt="BlockNotes-4515 GitHub Statistics"
+      width="49%"
+    />
+  </a>
 </p>
 
 

@@ -359,7 +359,7 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
      <img
       src="https://gitshine.com/card/BlockNotes-4515?theme=dark"
       alt="BlockNotes-4515 GitHub Statistics"
-      width="49%"
+      width="100%"
     />
   </a>
 </p>

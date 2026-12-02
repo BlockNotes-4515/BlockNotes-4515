@@ -15,9 +15,24 @@
 <img align="right" alt="Coding" width="400" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3b4607a1-1cc6-41f1-926f-892ae880e7a5" style = "border-radius: 75px">
 <!-- WHITE UI ANALYTICS OF MY REPO -->
 <p align="center">
-  <a href="https://gitscore.live/BlockNotes-4515">
-    <img src="https://gitscore.live/api/badge/BlockNotes-4515" alt="GitScore for BlockNotes-4515"/>
+  <a href="https://ghstats.dev/api/mini?username=BlockNotes-4515&theme=light&metric=hours">
+    <img src="https://img.shields.io/badge/GitHub_Hours-View-FFFFFF?style=flat&labelColor=F2F2F2" alt="GitHub Hours"/>
   </a>
+  &nbsp;
+  <a href="https://ghstats.dev/api/mini?username=BlockNotes-4515&theme=light&metric=contributions">
+    <img src="https://img.shields.io/badge/GitHub_Contributions-View-FFFFFF?style=flat&labelColor=F2F2F2" alt="GitHub Contributions"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ghstats.dev/api/sparkline?username=BlockNotes-4515&theme=light&days=30&width=320&height=80&border_radius=6.5">
+    <img src="https://ghstats.dev/api/sparkline?username=BlockNotes-4515&theme=light&days=30&width=320&height=80&border_radius=6.5" alt="30-Day Contribution Sparkline"/>
+  </a>
+</p>
+<p align="center">
+  <a href="https://gitscore.live/BlockNotes-4515">
+  <img src="https://img.shields.io/badge/GitScore-View-FFFFFF?style=flat&labelColor=F2F2F2&color=FFFFFF" alt="GitScore"/>
+</a>
 </p>
 <!-- HERE IS THE MAIN SECTION ABOVE -->
 

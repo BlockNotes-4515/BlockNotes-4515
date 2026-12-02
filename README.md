@@ -370,32 +370,7 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
 
 
 <!-- First Section -->
-<div align="left">
-  <picture>
-    <source
-      srcset="https://github-statistics-git-master-2edbef4a9bs-projects.vercel.app/api/wakatime?username=2edbef4a9b&layout=compact&theme=dracula&bg_color=0d1117&hide_border=true&langs_count=10&v2"
-      media="(prefers-color-scheme: dark)"
-    />
-    <source
-      srcset="https://github-statistics-git-master-2edbef4a9bs-projects.vercel.app/api/wakatime?username=2edbef4a9b&layout=compact&theme=default&hide_border=true&langs_count=10&v2"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-    />
-    <img
-      src="https://github-statistics-git-master-2edbef4a9bs-projects.vercel.app/api/wakatime?username=2edbef4a9b&layout=compact&theme=dracula&bg_color=0d1117&hide_border=true&langs_count=10&v2"
-      alt="2edbef4a9b's WakaTime stats"
-      height="240"
-    />
-  </picture>
-
-  <picture>
-    <img
-      src="StatsValues12.gif"
-      alt="FumoFumo"
-      height="216"
-      style="border-radius:5px;"
-    />
-  </picture>
-</div>
+[![BlockNotes-4515's GitHub stats](https://gitshine.com/card/BlockNotes-4515?theme=transparent&layout=city)](https://gitshine.com/stats/BlockNotes-4515)
 <br>
 
 <!-- Third Section -->

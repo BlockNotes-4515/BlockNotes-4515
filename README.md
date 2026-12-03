@@ -34,7 +34,7 @@
   </a>
 
   <a href="https://www.instagram.com/dhayaldhruv271/">
-    <img src="https://img.shields.io/badge/instagram-%40@dhayaldhruv271-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/instagram-%40dhayaldhruv271-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 

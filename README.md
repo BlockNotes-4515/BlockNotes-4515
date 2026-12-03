@@ -14,20 +14,29 @@
 
 <img align="right" alt="Coding" width="400" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/3b4607a1-1cc6-41f1-926f-892ae880e7a5" style = "border-radius: 75px">
 <!-- WHITE UI ANALYTICS OF MY REPO -->
+
 <p align="center">
-<a href="https://gitscore.live/BlockNotes-4515">
-  <img src="https://gitscore.live/api/badge/BlockNotes-4515" alt="GitScore for BlockNotes-4515"/>
-</a>
+  <a href="https://gitscore.live/BlockNotes-4515">
+    <img src="https://gitscore.live/api/badge/BlockNotes-4515" alt="GitScore"/>
+  </a>
 </p>
+
 <p align="left">
   <img src="https://img.shields.io/badge/ID-%40dhayaldhruv271-181717?style=for-the-badge&logo=github&logoColor=white" />
-   <a href="mailto:dhayaldhruv271@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-dhayaldhruv271%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+
+  <a href="mailto:dhayaldhruv271@gmail.com">
+    <img src="https://img.shields.io/badge/mail-dhayaldhruv271%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+
   <a href="https://www.linkedin.com/in/dhruv-dhayal-9568b7262/">
-    <img src="https://img.shields.io/badge/LinkedIn-dhruv--dhayal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/linkedin-dhruv--dhayal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://www.instagram.com/YOUR_USERNAME/">
+    <img src="https://img.shields.io/badge/instagram-%40YOUR_USERNAME-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
+
 
 <!-- HERE IS THE MAIN SECTION ABOVE -->
 

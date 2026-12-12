@@ -364,13 +364,6 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
     />
   </a>
 </p>
-<h2 align="center">LeetCode Badges</h2>
-<p align="center">
-  <a href="https://leetcode.com/u/dhayaldhru274/">
-    <img src="https://leetcode-badge-showcase.vercel.app/api?username=dhayaldhru274&theme=dark&animated=true" alt="LeetCode Badges" />
-  </a>
-</p>
-<hr>
 
 
 <p align="center">
@@ -430,6 +423,13 @@ As I approach the next phase of my journey, I'm eager to contribute my skills an
     height="250"
   />
 </a>
+<h2 align="center">LeetCode Badges</h2>
+<p align="center">
+  <a href="https://leetcode.com/u/dhayaldhru274/">
+    <img src="https://leetcode-badge-showcase.vercel.app/api?username=dhayaldhruv274&theme=dark&animated=true" alt="LeetCode Badges" />
+  </a>
+</p>
+<hr>
 <!--Github Contributions 3-D Models-->
 <h2 align="center">
   ✦ 3D CONTRIBUTION UNIVERSE
